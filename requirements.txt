@@ -1,0 +1,38 @@
+pypdf
+
+numpy
+pandas
+
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-groq
+
+# Embedding model
+sentence-transformers
+transformers
+
+# Vector database
+chromadb
+
+# Environment
+python-dotenv
+
+# Notebook
+jupyter
+ipykernel
+
+# Backend
+fastapi
+uvicorn
+pydantic
+
+# Interface
+gradio
+
+# Testing
+pytest
+httpx
